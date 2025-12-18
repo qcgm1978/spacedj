@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space DJ</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Polyfill for Node.js global object in browser
+        window.global = window;
+    </script>
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas"></canvas>
+        <div id="controls">
+            <div class="control-group">
+                <button id="autopilot">Autopilot</button>
+                <button id="settings">Settings</button>
+                <button id="vocals">Vocals</button>
+                <button id="playPause">Play/Pause</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="info">
+                <p>使用 WASD 键 + 方向键在 3D 空间中飞行</p>
+                <p>按空格键快速启停音乐生成</p>
+            </div>
+        </div>
+        <div id="status">
+            <p id="currentGenre">当前流派: 无</p>
+            <p id="connectionStatus">连接状态: 正常</p>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "spacedj",
+  "version": "1.0.0",
+  "description": "![](https://p3-flow-imagex-sign.byteimg.com/ocean-cloud-tos/image_skill/f3c4ef8c-57f9-49ae-a8a6-bc04d04335d2_1766047094423330024_origin~tplv-a9rns2rl98-image-qvalue.image?rcl=20251218163814AE4CD33CCAE6B87DC001\\&rk3s=8e244e95\\&rrcfp=026f1a63\\&x-expires=1797669495\\&x-signature=jpQBNdObhu0lBxBzeL3AJn8gub8%3D)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@magenta/music": "^1.23.1",
+    "@tensorflow/tfjs": "^4.22.0",
+    "three": "^0.182.0",
+    "umap-js": "^1.4.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
